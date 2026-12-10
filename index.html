@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кулінарний записник</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header__inner">
+            <a class="logo" href="#">Кулінарний<span>записник</span></a>
+            <nav class="nav">
+                <a class="nav__link" href="#catalog">Рецепти</a>
+                <a class="nav__link" href="#about">Про нас</a>
+                <a class="nav__link" href="#contacts">Контакти</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1 class="hero__title">Домашні торти та випічка</h1>
+        <p class="hero__text">Перевірені рецепти, які виходять з першого разу. Оберіть категорію і знайдіть десерт до свого свята.</p>
+    </section>
+
+    <main class="catalog" id="catalog">
+        <input class="filter__input filter__input--all" type="radio" name="category" id="f-all" checked>
+        <input class="filter__input filter__input--cakes" type="radio" name="category" id="f-cakes">
+        <input class="filter__input filter__input--baking" type="radio" name="category" id="f-baking">
+        <input class="filter__input filter__input--cold" type="radio" name="category" id="f-cold">
+
+        <div class="filter">
+            <label class="filter__btn filter__btn--all" for="f-all">Усі</label>
+            <label class="filter__btn filter__btn--cakes" for="f-cakes">Торти</label>
+            <label class="filter__btn filter__btn--baking" for="f-baking">Випічка</label>
+            <label class="filter__btn filter__btn--cold" for="f-cold">Холодні десерти</label>
+        </div>
+
+        <div class="cards">
+            <article class="card card--cakes">
+                <img class="card__img" src="img/cake-1.jpg" alt="Горіховий торт з вершковим кремом">
+                <div class="card__body">
+                    <span class="card__tag">Торти</span>
+                    <h3 class="card__title">Горіховий торт з вершковим кремом</h3>
+                    <p class="card__text">Шоколадні та світлі коржі, ніжний крем з маскарпоне і багато підсмажених волоських горіхів.</p>
+                    <ul class="card__meta">
+                        <li>3 год</li>
+                        <li>10 порцій</li>
+                    </ul>
+                    <a class="card__link" href="#recipe-1">Дивитися рецепт</a>
+                </div>
+            </article>
+            <article class="card card--baking">
+                <img class="card__img" src="img/cake-2.jpg" alt="Горіхово-морквяний кекс">
+                <div class="card__body">
+                    <span class="card__tag">Випічка</span>
+                    <h3 class="card__title">Горіхово-морквяний кекс</h3>
+                    <p class="card__text">Вологий кекс з морквою, корицею і пеканом. Простий у приготуванні, добре стоїть кілька днів.</p>
+                    <ul class="card__meta">
+                        <li>1 год 10 хв</li>
+                        <li>8 порцій</li>
+                    </ul>
+                    <a class="card__link" href="#recipe-2">Дивитися рецепт</a>
+                </div>
+            </article>
+            <article class="card card--cakes">
+                <img class="card__img" src="img/cake-3.jpg" alt="Маковий торт з полуницею">
+                <div class="card__body">
+                    <span class="card__tag">Торти</span>
+                    <h3 class="card__title">Маковий торт з полуницею</h3>
+                    <p class="card__text">Світлий і маковий бісквіти, вершковий крем та свіжа полуниця по краю.</p>
+                    <ul class="card__meta">
+                        <li>2 год</li>
+                        <li>10 порцій</li>
+                    </ul>
+                    <a class="card__link" href="#recipe-3">Дивитися рецепт</a>
+                </div>
+            </article>
+            <article class="card card--cold">
+                <img class="card__img" src="img/cake-4.jpg" alt="Шоколадно-кавовий мус-торт">
+                <div class="card__body">
+                    <span class="card__tag">Холодні десерти</span>
+                    <h3 class="card__title">Шоколадно-кавовий мус-торт</h3>
+                    <p class="card__text">Шоколадна основа і повітряний мус з молочного шоколаду з кавою.</p>
+                    <ul class="card__meta">
+                        <li>1 год 30 хв</li>
+                        <li>8 порцій</li>
+                    </ul>
+                    <a class="card__link" href="#recipe-4">Дивитися рецепт</a>
+                </div>
+            </article>
+            <article class="card card--cakes">
+                <img class="card__img" src="img/cake-5.jpg" alt="Медовик з яблучним конфітюром">
+                <div class="card__body">
+                    <span class="card__tag">Торти</span>
+                    <h3 class="card__title">Медовик з яблучним конфітюром</h3>
+                    <p class="card__text">Класичні медові коржі зі сметанним кремом і яблучним конфітюром.</p>
+                    <ul class="card__meta">
+                        <li>2 год 30 хв</li>
+                        <li>12 порцій</li>
+                    </ul>
+                    <a class="card__link" href="#recipe-5">Дивитися рецепт</a>
+                </div>
+            </article>
+            <article class="card card--baking">
+                <img class="card__img" src="img/cake-6.jpg" alt="Тістечка-кошики з маком">
+                <div class="card__body">
+                    <span class="card__tag">Випічка</span>
+                    <h3 class="card__title">Тістечка-кошики з маком</h3>
+                    <p class="card__text">Пісочні кошики з маковою начинкою, медом і родзинками під рожевою глазур'ю.</p>
+                    <ul class="card__meta">
+                        <li>1 год 20 хв</li>
+                        <li>12 штук</li>
+                    </ul>
+                    <a class="card__link" href="#recipe-6">Дивитися рецепт</a>
+                </div>
+            </article>
+            <article class="card card--cold">
+                <img class="card__img" src="img/cake-7.jpg" alt="Апельсиновий торт-суфле">
+                <div class="card__body">
+                    <span class="card__tag">Холодні десерти</span>
+                    <h3 class="card__title">Апельсиновий торт-суфле</h3>
+                    <p class="card__text">Бісквіт, сирне суфле з апельсиновою цедрою і шар прозорого желе.</p>
+                    <ul class="card__meta">
+                        <li>1 год 40 хв</li>
+                        <li>10 порцій</li>
+                    </ul>
+                    <a class="card__link" href="#recipe-7">Дивитися рецепт</a>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer class="footer" id="contacts">
+        <div class="footer__inner">
+            <div class="footer__col footer__about" id="about">
+                <a class="logo logo--light" href="#">Кулінарний<span>записник</span></a>
+                <p class="footer__text">Збираємо рецепти, які готуємо вдома для родини та друзів. Кожен рецепт перевірений на нашій кухні.</p>
+            </div>
+            <div class="footer__col footer__cats">
+                <h4 class="footer__title">Категорії</h4>
+                <ul class="footer__list">
+                    <li><label for="f-cakes">Торти</label></li>
+                    <li><label for="f-baking">Випічка</label></li>
+                    <li><label for="f-cold">Холодні десерти</label></li>
+                </ul>
+            </div>
+            <div class="footer__col footer__contacts">
+                <h4 class="footer__title">Контакти</h4>
+                <ul class="footer__list">
+                    <li>Київ, вул. Солом'янська, 7</li>
+                    <li><a href="tel:+380441234567">+380441234567</a></li>
+                    <li><a href="mailto:hello@recipes.ua">hello@recipes.ua</a></li>
+                </ul>
+            </div>
+            <div class="footer__col footer__social">
+                <h4 class="footer__title">Ми в мережі</h4>
+                <div class="footer__icons">
+                    <a class="footer__icon" href="#">IG</a>
+                    <a class="footer__icon" href="#">FB</a>
+                    <a class="footer__icon" href="#">TG</a>
+                    <a class="footer__icon" href="#">YT</a>
+                </div>
+            </div>
+        </div>
+        <p class="footer__copy">&copy; 2026 Кулінарний записник. Ніжніковський Давід, ПД-22</p>
+    </footer>
+
+    <div class="modal" id="recipe-1">
+        <a class="modal__backdrop" href="#catalog" aria-label="Закрити"></a>
+        <div class="modal__box">
+            <a class="modal__close" href="#catalog" aria-label="Закрити"></a>
+            <img class="modal__img" src="img/cake-1.jpg" alt="Горіховий торт з вершковим кремом">
+            <div class="modal__content">
+                <h3 class="modal__title">Горіховий торт з вершковим кремом</h3>
+                <h4 class="modal__subtitle">Інгредієнти</h4>
+                <ul class="modal__list">
+                    <li>4 яйця</li>
+                    <li>200 г цукру</li>
+                    <li>150 г борошна</li>
+                    <li>2 ст. л. какао</li>
+                    <li>1 ч. л. розпушувача</li>
+                    <li>150 г волоських горіхів</li>
+                    <li>400 мл вершків 33%</li>
+                    <li>250 г маскарпоне</li>
+                    <li>80 г цукрової пудри</li>
+                </ul>
+                <h4 class="modal__subtitle">Приготування</h4>
+                <p class="modal__text">Яйця збиваємо з цукром до пишної світлої маси, поступово додаємо борошно з розпушувачем. Ділимо тісто на дві частини, в одну додаємо какао. Випікаємо коржі при 180 градусах 20-25 хвилин і розрізаємо кожен навпіл. Горіхи підсмажуємо на сухій сковорідці та подрібнюємо. Вершки збиваємо з пудрою, в кінці додаємо маскарпоне. Збираємо торт, чергуючи темні й світлі коржі, кожен перемащуємо кремом і посипаємо горіхами. Ставимо в холодильник на ніч.</p>
+            </div>
+        </div>
+    </div>
+    <div class="modal" id="recipe-2">
+        <a class="modal__backdrop" href="#catalog" aria-label="Закрити"></a>
+        <div class="modal__box">
+            <a class="modal__close" href="#catalog" aria-label="Закрити"></a>
+            <img class="modal__img" src="img/cake-2.jpg" alt="Горіхово-морквяний кекс">
+            <div class="modal__content">
+                <h3 class="modal__title">Горіхово-морквяний кекс</h3>
+                <h4 class="modal__subtitle">Інгредієнти</h4>
+                <ul class="modal__list">
+                    <li>200 г цукру</li>
+                    <li>160 мл рослинної олії</li>
+                    <li>60 г несолодкого йогурту</li>
+                    <li>3 яйця</li>
+                    <li>250 г борошна</li>
+                    <li>1 ч. л. розпушувача</li>
+                    <li>2 ч. л. кориці</li>
+                    <li>0,5 ч. л. солі</li>
+                    <li>260 г моркви</li>
+                    <li>100 г горіхів пекан</li>
+                </ul>
+                <h4 class="modal__subtitle">Приготування</h4>
+                <p class="modal__text">Олію змішуємо з цукром, додаємо йогурт і по одному вводимо яйця. Окремо змішуємо борошно, розпушувач, корицю й сіль. Моркву натираємо на дрібній тертці, горіхи рубаємо ножем. Поступово вводимо сухі інгредієнти в рідке тісто, в кінці додаємо моркву й горіхи. Форму змащуємо маслом і присипаємо борошном. Випікаємо при 170 градусах 40-45 хвилин, готовність перевіряємо дерев'яною шпажкою. Зверху можна прикрасити ягодою малини.</p>
+            </div>
+        </div>
+    </div>
+    <div class="modal" id="recipe-3">
+        <a class="modal__backdrop" href="#catalog" aria-label="Закрити"></a>
+        <div class="modal__box">
+            <a class="modal__close" href="#catalog" aria-label="Закрити"></a>
+            <img class="modal__img" src="img/cake-3.jpg" alt="Маковий торт з полуницею">
+            <div class="modal__content">
+                <h3 class="modal__title">Маковий торт з полуницею</h3>
+                <h4 class="modal__subtitle">Інгредієнти</h4>
+                <ul class="modal__list">
+                    <li>5 яєць</li>
+                    <li>150 г цукру</li>
+                    <li>120 г борошна</li>
+                    <li>3 ст. л. маку</li>
+                    <li>500 г полуниці</li>
+                    <li>400 мл вершків 33%</li>
+                    <li>250 г маскарпоне</li>
+                    <li>2 ст. л. цукрової пудри</li>
+                    <li>кілька листочків м'яти</li>
+                </ul>
+                <h4 class="modal__subtitle">Приготування</h4>
+                <p class="modal__text">Білки збиваємо з половиною цукру в міцну піну, жовтки розтираємо з рештою цукру. Обережно з'єднуємо обидві маси і вводимо борошно. Половину тіста змішуємо з маком. Випікаємо світлий і маковий бісквіти при 180 градусах по 20 хвилин. Вершки збиваємо з пудрою, додаємо маскарпоне. Полуницю ріжемо навпіл і викладаємо по краю форми зрізом до стінки. Чергуємо бісквіти й крем з полуницею, охолоджуємо щонайменше 6 годин. Прикрашаємо цілими ягодами та м'ятою.</p>
+            </div>
+        </div>
+    </div>
+    <div class="modal" id="recipe-4">
+        <a class="modal__backdrop" href="#catalog" aria-label="Закрити"></a>
+        <div class="modal__box">
+            <a class="modal__close" href="#catalog" aria-label="Закрити"></a>
+            <img class="modal__img" src="img/cake-4.jpg" alt="Шоколадно-кавовий мус-торт">
+            <div class="modal__content">
+                <h3 class="modal__title">Шоколадно-кавовий мус-торт</h3>
+                <h4 class="modal__subtitle">Інгредієнти</h4>
+                <ul class="modal__list">
+                    <li>100 г темного шоколаду</li>
+                    <li>80 г вершкового масла</li>
+                    <li>2 яйця</li>
+                    <li>80 г цукру</li>
+                    <li>50 г борошна</li>
+                    <li>200 г молочного шоколаду</li>
+                    <li>400 мл вершків 33%</li>
+                    <li>2 ч. л. розчинної кави</li>
+                    <li>10 г желатину</li>
+                    <li>шоколадна крихта</li>
+                </ul>
+                <h4 class="modal__subtitle">Приготування</h4>
+                <p class="modal__text">Темний шоколад розтоплюємо з маслом, додаємо збиті з цукром яйця й борошно. Випікаємо основу в кільці при 180 градусах 20 хвилин. Желатин замочуємо в холодній воді. Половину вершків нагріваємо з кавою, розчиняємо в них молочний шоколад і желатин, остуджуємо. Решту вершків збиваємо до м'яких піків і обережно з'єднуємо з шоколадною масою. Викладаємо мус на основу і залишаємо в холодильнику на ніч. Перед подачею посипаємо шоколадною крихтою.</p>
+            </div>
+        </div>
+    </div>
+    <div class="modal" id="recipe-5">
+        <a class="modal__backdrop" href="#catalog" aria-label="Закрити"></a>
+        <div class="modal__box">
+            <a class="modal__close" href="#catalog" aria-label="Закрити"></a>
+            <img class="modal__img" src="img/cake-5.jpg" alt="Медовик з яблучним конфітюром">
+            <div class="modal__content">
+                <h3 class="modal__title">Медовик з яблучним конфітюром</h3>
+                <h4 class="modal__subtitle">Інгредієнти</h4>
+                <ul class="modal__list">
+                    <li>3 ст. л. меду</li>
+                    <li>150 г цукру</li>
+                    <li>100 г вершкового масла</li>
+                    <li>2 яйця</li>
+                    <li>1 ч. л. соди</li>
+                    <li>400 г борошна</li>
+                    <li>500 г яблук</li>
+                    <li>100 г цукру для начинки</li>
+                    <li>300 г сметани 25%</li>
+                    <li>100 г насіння соняшника</li>
+                </ul>
+                <h4 class="modal__subtitle">Приготування</h4>
+                <p class="modal__text">Мед, цукор і масло розтоплюємо на водяній бані, додаємо соду і чекаємо, поки маса посвітлішає. Знімаємо з вогню, вбиваємо яйця і замішуємо тісто з борошном. Ділимо на 4 частини, розкачуємо і випікаємо коржі при 180 градусах по 7-8 хвилин. Яблука тушкуємо з цукром до густого конфітюру. Сметану збиваємо з ложкою цукрової пудри. Коржі перемащуємо по черзі конфітюром і кремом. Верх поливаємо медом і посипаємо підсмаженим насінням.</p>
+            </div>
+        </div>
+    </div>
+    <div class="modal" id="recipe-6">
+        <a class="modal__backdrop" href="#catalog" aria-label="Закрити"></a>
+        <div class="modal__box">
+            <a class="modal__close" href="#catalog" aria-label="Закрити"></a>
+            <img class="modal__img" src="img/cake-6.jpg" alt="Тістечка-кошики з маком">
+            <div class="modal__content">
+                <h3 class="modal__title">Тістечка-кошики з маком</h3>
+                <h4 class="modal__subtitle">Інгредієнти</h4>
+                <ul class="modal__list">
+                    <li>200 г борошна</li>
+                    <li>120 г холодного масла</li>
+                    <li>1 жовток</li>
+                    <li>50 г цукру</li>
+                    <li>150 г маку</li>
+                    <li>3 ст. л. меду</li>
+                    <li>50 г родзинок</li>
+                    <li>1 білок</li>
+                    <li>100 г цукрової пудри</li>
+                    <li>кілька крапель бурякового соку</li>
+                </ul>
+                <h4 class="modal__subtitle">Приготування</h4>
+                <p class="modal__text">Холодне масло рубаємо з борошном у крихту, додаємо жовток і цукор, швидко замішуємо тісто. Загортаємо в плівку і охолоджуємо 30 хвилин. Мак запарюємо окропом, потім перемелюємо з медом і родзинками. Тісто розподіляємо по формочках і наповнюємо маковою начинкою. Випікаємо при 180 градусах 20-25 хвилин. Білок збиваємо з пудрою і краплею бурякового соку, глазуруємо верх охолоджених кошиків.</p>
+            </div>
+        </div>
+    </div>
+    <div class="modal" id="recipe-7">
+        <a class="modal__backdrop" href="#catalog" aria-label="Закрити"></a>
+        <div class="modal__box">
+            <a class="modal__close" href="#catalog" aria-label="Закрити"></a>
+            <img class="modal__img" src="img/cake-7.jpg" alt="Апельсиновий торт-суфле">
+            <div class="modal__content">
+                <h3 class="modal__title">Апельсиновий торт-суфле</h3>
+                <h4 class="modal__subtitle">Інгредієнти</h4>
+                <ul class="modal__list">
+                    <li>3 яйця</li>
+                    <li>100 г цукру</li>
+                    <li>100 г борошна</li>
+                    <li>500 г м'якого сиру</li>
+                    <li>300 мл вершків 33%</li>
+                    <li>150 г цукру для суфле</li>
+                    <li>2 апельсини</li>
+                    <li>20 г желатину</li>
+                    <li>1 пакет апельсинового желе</li>
+                </ul>
+                <h4 class="modal__subtitle">Приготування</h4>
+                <p class="modal__text">Яйця збиваємо з цукром, додаємо борошно і випікаємо бісквіт при 180 градусах 20 хвилин. Желатин замочуємо, потім розчиняємо в теплому соку одного апельсина. Сир перетираємо з цукром і цедрою, додаємо збиті вершки та желатин. Викладаємо суфле на бісквіт у кільці і даємо застигнути. Другий апельсин ріжемо тонкими скибочками і викладаємо зверху. Заливаємо охолодженим желе і ставимо в холодильник на 4-5 годин.</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
